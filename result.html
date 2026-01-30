@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+</head>
+<body>
+
+<h2>Resume Result</h2>
+
+<h3>Status: {{ result }}</h3>
+
+{% if result == "REJECTED" %}
+    <h4>Reasons:</h4>
+    <ul>
+        {% for r in reasons %}
+        <li>{{ r }}</li>
+        {% endfor %}
+    </ul>
+
+    <h4>How to Improve:</h4>
+    <ul>
+        {% for t in tips %}
+        <li>{{ t }}</li>
+        {% endfor %}
+    </ul>
+{% endif %}
+
+</body>
+</html>
